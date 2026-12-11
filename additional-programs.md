@@ -20,6 +20,7 @@ breadcrumbs: true
     <p>QRFUp is a 501(c)(3) nonprofit focused on suicide prevention and crisis intervention for active-duty service members, veterans, first responders, and their families. Operation Antifragile partners with QRFUp to help our community find support and put a plan in place before a crisis hits.</p>
     <p>The free QRFUp app helps you manage day-to-day stress, find verified local resources, and build a personal safety plan. When things get hard, you can pull up the steps you’ve chosen, see who you want to call, or request a callback from the peer warmline.</p>
     <p>Your check-ins and safety plan stay private unless you choose to share them. You can access your safety plan, grounding exercises, and key contacts even without an internet connection.</p>
+    <p><a class="button" href="https://www.qrfup.org/app-registration" target="_blank" rel="noopener noreferrer">Register for the QRFUp App</a></p>
   </div>
 </section>
 
@@ -70,5 +71,6 @@ breadcrumbs: true
       <li>Fluid transitions between movements</li>
     </ul>
     <p>One of the biggest benefits is that the landmine allows newer athletes to safely develop power and timing without the steep learning curve of full Olympic lifting. It’s scalable, versatile, and effective whether you’re training for performance, resilience, or general strength.</p>
+    <p><a class="button" href="https://marketplace.trainheroic.com/brand/landmine-university" target="_blank" rel="noopener noreferrer">Explore Landmine University</a></p>
   </div>
 </section>
