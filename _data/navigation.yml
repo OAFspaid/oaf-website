@@ -3,18 +3,23 @@ main:
     url: /
   - title: About Us
     url: /about/
-  - title: Our Services
+  - title: Programs & Services
+    url: /programs-services/
     section: services
     children:
-      - title: Operation Antifragile on Skool
-        url: https://www.skool.com/operation-antifragile-6824/about
-        external: true
-      - title: OAF Strength and Conditioning
+      - title: "Coaching: Strength Training"
         url: /physical-training/
         children:
           - title: TrainHeroic
             url: https://marketplace.trainheroic.com/workout-plan/team/operation-antifragile
             external: true
+      - title: Care Packages & Equipment Suggestions
+        url: /care-packages-equipment/
+      - title: Additional Programs & Resources
+        url: /additional-programs/
+      - title: Operation Antifragile on Skool
+        url: https://www.skool.com/operation-antifragile-6824/about
+        external: true
       - title: Modern Athlete Warfighter Program
         url: /modern-athlete-warfighter-program/
       - title: "Modern Athlete Warfighter Program: Mobility and Stability"
@@ -23,10 +28,6 @@ main:
         url: /old-bull-captains-coaches/
       - title: LiftLab Mobile App
         url: /liftlab-app/
-      - title: Nutrition Health
-        url: /nutrition-health/
-      - title: Mental Fortitude
-        url: /mental-fortitude/
   - title: Blog
     url: /blog/
   - title: Merch
@@ -37,10 +38,8 @@ main:
         external: true
       - title: Freedom Bear Coffee
         url: /freedom-bear-coffee/
-  - title: Apply for Support
-    url: https://app.operationantifragile.com/apply
-    external: true
-    highlight: true
+  - title: Support
+    url: /support/
 
 actions:
   donate:

@@ -5,20 +5,43 @@
   background_image: /assets/images/6356.jpg
   hide_legacy_intro: true
 
+"/programs-services/":
+  eyebrow: Programs & Services
+  title_html: Programs and Services
+  lead: At Operation Antifragile, we know true strength goes beyond what you can lift in the gym. It’s about becoming stronger both physically and mentally, in the face of stress and adversity. Through purposeful strength training, educational resources, and building community, we provide the tools, guidance, and accountability needed to help withstand life’s toughest challenges.
+  background_image: /assets/images/bg-2.png
+
+"/support/":
+  eyebrow: Support
+  title_html: Support Operation Antifragile
+  lead: Help provide training services, recovery tools, and ongoing support to people who may not otherwise have access to these resources.
+  background_image: /assets/images/bg-13.png
+
+"/care-packages-equipment/":
+  eyebrow: Programs & Services
+  title_html: Care Packages & Equipment Suggestions
+  lead: Personalized care packages, equipment, education, and recovery resources for people who need support.
+  background_image: /assets/images/2025/01/antifragile-training.jpg
+
+"/additional-programs/":
+  eyebrow: Programs & Services
+  title_html: Additional Programs & Resources
+  lead: Explore partner programs, tools, and resources that support physical and mental resilience.
+  background_image: /assets/images/2025/08/modern-athlete-program-training.webp
+
 "/physical-training/":
-  eyebrow: Our Services
+  eyebrow: Programs & Services
   lead: Strength, conditioning, mobility, and recovery guidance designed for tactical readiness and long-term resilience.
   background_image: /assets/images/2025/01/antifragile-training.jpg
-  primary_button_text: Join Us on Skool
-  primary_button_url: https://www.skool.com/operation-antifragile-6824/about
+  primary_button_text: Join Operation Antifragile
+  primary_button_url: https://app.operationantifragile.com/apply
   primary_button_external: true
   secondary_button_text: Join the Team on TrainHeroic
   secondary_button_url: https://marketplace.trainheroic.com/workout-plan/team/operation-antifragile
   secondary_button_external: true
-  hide_legacy_intro: true
 
 "/modern-athlete-warfighter-program/":
-  eyebrow: Our Services
+  eyebrow: Programs & Services
   lead: Performance-driven strength and conditioning for those committed to getting stronger under stress.
   background_image: /assets/images/2025/08/modern-athlete-program-training.webp
   primary_button_text: Join Us on Skool
@@ -27,7 +50,7 @@
   hide_legacy_intro: true
 
 "/modern-athlete-warfighter-mobility-and-stability-program/":
-  eyebrow: Our Services
+  eyebrow: Programs & Services
   lead: Restore movement quality, joint health, and foundational strength with a tactical mobility-focused plan.
   background_image: /assets/images/2025/08/modern-warfighter-stability-mobility.webp
   primary_button_text: Get the Program
@@ -36,7 +59,7 @@
   hide_legacy_intro: true
 
 "/old-bull-captains-coaches/":
-  eyebrow: Our Services
+  eyebrow: Programs & Services
   lead: Leadership-forward training that helps busy coaches and captains stay strong, prepared, and accountable.
   background_image: /assets/images/2025/09/old-bull-training.webp
   primary_button_text: Join the Team
@@ -45,29 +68,11 @@
   hide_legacy_intro: true
 
 "/liftlab-app/":
-  eyebrow: Our Services
+  eyebrow: Programs & Services
   lead: Precision training powered by AI, camera tech, and adaptive programming built for smarter strength work.
   background_image: /assets/images/2025/08/lift-lab-app.webp
-  primary_button_text: LiftLab App (iOS Only)
+  primary_button_text: Access LiftLab
   primary_button_url: https://apps.apple.com/redeem?ctx=offercodes&id=6563138857&code=OAFMEMBERS
-  primary_button_external: true
-  hide_legacy_intro: true
-
-"/nutrition-health/":
-  eyebrow: Our Services
-  lead: Fuel recovery, clarity, and consistent performance with practical nutrition guidance for high-stress lives.
-  background_image: /assets/images/2024/01/img-14.png
-  primary_button_text: Discover Better Nutrition
-  primary_button_url: /assets/images/2024/12/Nutrition-Protocol-Anti-Fragile.pdf
-  primary_button_newtab: true
-  hide_legacy_intro: true
-
-"/mental-fortitude/":
-  eyebrow: Our Services
-  lead: Develop practical tools for resilience, nervous-system regulation, and clear thinking under pressure.
-  background_image: /assets/images/2024/12/mental-conditioning.jpg
-  primary_button_text: Insight Timer
-  primary_button_url: https://insig.ht/sJuw8Ivuc5b
   primary_button_external: true
   hide_legacy_intro: true
 

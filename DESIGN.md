@@ -20,14 +20,14 @@ This presentation layer is an **OAF Jekyll port inspired by the live site's publ
 | Page type | Layout | Current route mapping |
 | --- | --- | --- |
 | Homepage | `home` | `/` |
-| Standard pages | `page` | `/about/`, `/site-map/`, `/thank-you/`, `/404.html` |
-| Program/service pages | `program` | `/physical-training/`, `/modern-athlete-warfighter-program/`, `/modern-athlete-warfighter-mobility-and-stability-program/`, `/old-bull-captains-coaches/`, `/liftlab-app/`, `/nutrition-health/`, `/mental-fortitude/` |
+| Standard pages | `page` | `/about/`, `/programs-services/`, `/support/`, `/care-packages-equipment/`, `/additional-programs/`, `/site-map/`, `/thank-you/`, `/404.html` |
+| Program/service pages | `program` | `/physical-training/`, `/modern-athlete-warfighter-program/`, `/modern-athlete-warfighter-mobility-and-stability-program/`, `/old-bull-captains-coaches/`, `/liftlab-app/` |
 | Blog index | `blog` | `/blog/` |
 | Blog posts | `post` | all `_posts/*.md` routes |
 | Contact page | `page` | `/contact-us/` |
 | Legal pages | `page` | `/privacy-policy/`, `/disclaimer/` |
 
-This mapping preserves migrated content and URLs while moving visible structure into reusable Jekyll primitives. It intentionally reimplements public-facing patterns—absolute hero headers, inner-page hero bands, CTA panels, breadcrumbs, and responsive blog/article cards—without copying Elementor-generated CSS verbatim or packaging plugin code.
+This mapping reflects the current published routes while moving visible structure into reusable Jekyll primitives. Retired program pages are kept under `_archive/` and excluded from generated output. The site intentionally reimplements public-facing patterns—absolute hero headers, inner-page hero bands, CTA panels, breadcrumbs, and responsive blog/article cards—without copying Elementor-generated CSS verbatim or packaging plugin code.
 
 ## Visual System
 

@@ -50,6 +50,7 @@ layout: default
           image_alt=pillar.image_alt
           title=pillar.title
           url=pillar.url
+          external=pillar.external
         %}
       {% endfor %}
     </div>
@@ -100,8 +101,10 @@ layout: default
         {% endfor %}
       </div>
     </div>
-    <div class="mission-block__actions">
-      <a class="button" href="{% if home.closing.button_external %}{{ home.closing.button_url }}{% else %}{{ home.closing.button_url | relative_url }}{% endif %}"{% if home.closing.button_external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ home.closing.button_text }}</a>
-    </div>
+    {% if home.closing.button_url %}
+      <div class="mission-block__actions">
+        <a class="button" href="{% if home.closing.button_external %}{{ home.closing.button_url }}{% else %}{{ home.closing.button_url | relative_url }}{% endif %}"{% if home.closing.button_external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ home.closing.button_text }}</a>
+      </div>
+    {% endif %}
   </div>
 </section>

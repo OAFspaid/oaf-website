@@ -65,9 +65,50 @@
   padding: var(--section-space) 0;
 }
 
+.page-shell__content > .content-section--about-mission {
+  padding-bottom: 0.75rem;
+}
+
+.page-shell__content > .content-section--about-video {
+  padding-block: 0;
+  margin-top: 0.75rem;
+}
+
+.page-shell__content > .content-section--about-video + .content-section {
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+}
+
 .section-content {
   width: min(calc(100% - (var(--gutter) * 2)), var(--content-width));
   margin-inline: auto;
+}
+
+.about-leadership {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.75fr) minmax(0, 1.55fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.about-leadership__portrait {
+  margin: 0;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.about-leadership__portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.about-leadership__copy h2 {
+  margin-top: 0;
 }
 
 .cta-block {

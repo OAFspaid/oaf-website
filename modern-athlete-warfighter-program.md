@@ -2,21 +2,20 @@
 layout: program
 title: "Modern Athlete Warfighter Program"
 permalink: /modern-athlete-warfighter-program/
-description: "Access the Modern Athlete Strength Systems Warfighter program through Operation Antifragile and support the mission while you train."
-hero_kicker: "Our Services"
+description: "Access the Modern Athlete Strength Systems Warfighter program through Operation Antifragile."
+hero_kicker: "Programs & Services"
 hero_title: "Modern Athlete Strength Systems: Warfighter Program"
 breadcrumbs: true
 featured_image: "/assets/images/2025/08/modern-athlete-program-training.webp"
 featured-image-alt: "Modern Athlete Warfighter training"
-cta-text: "Discover Training Designed for You"
+cta-text: "Access Modern Athlete: Warfighter"
 cta-url: "https://www.skool.com/operation-antifragile-6824/about"
 ---
 
 <section class="content-section">
   <div class="section-content">
-    <p>At Operation Antifragile, we believe physical training is a foundational pillar of rebuilding a strong, resilient life. That’s why we’ve partnered with Modern Athlete Strength Systems to provide our members with access to Warfighter, a premier strength and conditioning program designed by Division 1 strength and conditioning coaches and Special Operations veterans.</p>
-    <h3>For OAF Members</h3>
-    <p>If you’re accepted into the Operation Antifragile program, you’ll receive full, free access to Warfighter. This program was built specifically for those committed to becoming stronger, both physically and mentally. Training is delivered daily and focuses on functional strength, conditioning, and real-world readiness.</p>
+    <p>We’ve partnered with Modern Athlete Strength Systems to provide OAF members with free access to Warfighter, a premier strength and conditioning program designed by Division 1 strength and conditioning coaches and Special Operations veterans.</p>
+    <p>This program was built specifically for those committed to becoming stronger, both physically and mentally. Training is delivered daily and focuses on functional strength, conditioning, and real-world readiness.</p>
     <ul>
       <li>Daily strength and conditioning workouts</li>
       <li>Expert coaching from top-tier performance staff</li>
@@ -24,6 +23,7 @@ cta-url: "https://www.skool.com/operation-antifragile-6824/about"
       <li>Instructional videos and technique support</li>
       <li>A community of hundreds of athletes committed to the same mission: getting better</li>
     </ul>
+    <p><a class="button" href="https://www.skool.com/operation-antifragile-6824/about" target="_blank" rel="noopener noreferrer">Access Modern Athlete: Warfighter</a></p>
   </div>
 </section>
 

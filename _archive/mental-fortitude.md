@@ -1,5 +1,6 @@
 ---
 layout: program
+published: false
 title: "Mental Fortitude"
 permalink: /mental-fortitude/
 description: "Sharpen the mind, regulate stress, and build resilience with Operation Antifragile’s mental fortitude training."

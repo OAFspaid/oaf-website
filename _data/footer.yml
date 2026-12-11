@@ -7,9 +7,8 @@ columns:
       - title: Merch
         url: https://operationantifragile.secure-decoration.com/
         external: true
-      - title: Apply for Support
-        url: https://app.operationantifragile.com/apply
-        external: true
+      - title: Support
+        url: /support/
 
 legal_links:
   - title: Disclaimer
