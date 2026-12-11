@@ -56,6 +56,20 @@
   align-items: stretch;
 }
 
+.site-nav__item-heading {
+  display: flex;
+  align-items: stretch;
+}
+
+.site-nav__item-heading--linked .site-nav__link--parent {
+  padding-right: 0.25rem;
+}
+
+.site-nav__item-heading--linked .site-nav__link--toggle {
+  padding-left: 0.35rem;
+  padding-right: 0.65rem;
+}
+
 .site-nav__item + .site-nav__item {
   margin-top: 0;
 }
@@ -75,7 +89,7 @@
 
 .site-nav__link:hover,
 .site-nav__link:focus-visible,
-.site-nav__item.is-active > .site-nav__link,
+.site-nav__item.is-active > .site-nav__item-heading .site-nav__link,
 .site-nav__link.is-current {
   color: var(--color-primary);
 }

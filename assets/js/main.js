@@ -18,7 +18,7 @@ function initHeaderNav() {
     submenuToggles.forEach(submenuToggle => {
       const shouldStayOpen = except && submenuToggle === except;
       submenuToggle.setAttribute('aria-expanded', shouldStayOpen ? 'true' : 'false');
-      submenuToggle.parentElement.classList.toggle('is-open', Boolean(shouldStayOpen));
+      submenuToggle.closest('.site-nav__item').classList.toggle('is-open', Boolean(shouldStayOpen));
     });
   }
 
@@ -44,7 +44,7 @@ function initHeaderNav() {
   }
 
   submenuToggles.forEach(submenuToggle => {
-    const item = submenuToggle.parentElement;
+    const item = submenuToggle.closest('.site-nav__item');
 
     submenuToggle.addEventListener('click', function() {
       const isExpanded = submenuToggle.getAttribute('aria-expanded') === 'true';

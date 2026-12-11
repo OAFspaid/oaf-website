@@ -1,7 +1,7 @@
 hero:
   eyebrow: Operation Antifragile
   title_html: "A New Mission To Strengthen Our Veterans <span>&amp;</span> First Responders"
-  primary_button_text: Apply for Support
+  primary_button_text: Join Operation Antifragile
   primary_button_url: https://app.operationantifragile.com/apply
   primary_button_external: true
   background_image: /assets/images/5536.png
@@ -28,15 +28,18 @@ pillars:
     image: /assets/images/2024/12/strategic-strength-training.png
     image_alt: Strength training program
   - title: "Mental<br>Fortitude"
-    url: /mental-fortitude/
+    url: https://www.skool.com/operation-antifragile-6824/about
+    external: true
     image: /assets/images/2024/12/mental-fortitude.png
     image_alt: Mental fortitude training
   - title: "Mobility<br>Support"
-    url: /modern-athlete-warfighter-mobility-and-stability-program/
+    url: https://marketplace.trainheroic.com/workout-plan/program/athlete-strength-program-1738374791?attrib=260991-aff-operationantifragile
+    external: true
     image: /assets/images/2024/01/img-3.png
     image_alt: Mobility support program
-  - title: "Nutrition &amp;<br>Health Support"
-    url: /nutrition-health/
+  - title: "Nutrition &amp;<br>Health"
+    url: https://www.skool.com/operation-antifragile-6824/about
+    external: true
     image: /assets/images/2025/01/nutrition-training-program.png
     image_alt: Nutrition and health support
 
@@ -60,6 +63,3 @@ closing:
   paragraphs:
     - "The journey from service back to civilian life, or finding balance between work and home as a first responder, can be overwhelming. Creating a routine that focuses on total health and wellness can be the key to strength, healing, and hope. Our programs are designed with you in mind—because we’ve walked that same path."
     - "Join us in this new mission. Let’s build positive, sustainable lifestyle habits that will not only help you manage the symptoms of <strong>Operator Syndrome</strong> but also empower you to live a life of resilience, strength, and purpose."
-  button_text: Apply for Support
-  button_url: https://app.operationantifragile.com/apply
-  button_external: true

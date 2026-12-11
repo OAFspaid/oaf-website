@@ -100,12 +100,25 @@
     flex-direction: column;
   }
 
+  .site-nav__item-heading {
+    width: 100%;
+  }
+
   .site-nav__link,
   .site-nav__link--toggle {
     width: 100%;
     justify-content: space-between;
     padding: 1rem 1.25rem;
     border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .site-nav__item-heading--linked .site-nav__link--parent {
+    flex: 1 1 auto;
+  }
+
+  .site-nav__item-heading--linked .site-nav__link--toggle {
+    flex: 0 0 auto;
+    width: auto;
   }
 
   .site-nav__submenu {
@@ -142,6 +155,10 @@
   .hero__inner {
     min-height: auto;
     padding-top: 190px;
+  }
+
+  .about-leadership {
+    grid-template-columns: 220px minmax(0, 1fr);
   }
 
   .split-copy,
@@ -200,6 +217,14 @@
   .feature-grid--pillars,
   .post-grid {
     grid-template-columns: 1fr;
+  }
+
+  .about-leadership {
+    grid-template-columns: 1fr;
+  }
+
+  .about-leadership__portrait {
+    width: min(100%, 22rem);
   }
 
   .cta-panel {
