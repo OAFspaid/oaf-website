@@ -86,13 +86,16 @@
 
 .about-leadership {
   display: grid;
-  grid-template-columns: minmax(240px, 0.75fr) minmax(0, 1.55fr);
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
   align-items: start;
-  gap: clamp(1.5rem, 4vw, 3.5rem);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  max-width: 980px;
 }
 
 .about-leadership__portrait {
   margin: 0;
+  width: 100%;
+  max-width: 280px;
   background: var(--color-surface-muted);
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-card);
@@ -102,9 +105,10 @@
 .about-leadership__portrait img {
   display: block;
   width: 100%;
-  aspect-ratio: 2 / 3;
+  height: 350px;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 25%;
+  object-position: center 20%;
 }
 
 .about-leadership__copy h2 {
